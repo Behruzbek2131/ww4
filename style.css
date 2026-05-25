@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 1s ease;
+    background-image: url("img/bg-weather.png");
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.obhavo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img {
+    width: 100px;
+    height: 90px;
+    position: fixed;
+    top: 20px;
+}
+
+.img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.obhavo_img img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    transition: 0.4s ease;
+}
+
+.obhavo_img img.active {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 15px white);
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 300px;
+}
+
+.text {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    position: fixed;
+    bottom: 80px;
+}
+
+.h1 h1 {
+    font-size: 120px;
+    font-weight: 700;
+}
+
+.local {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.local h3 {
+    font-size: 40px;
+    border-bottom: 2px solid white;
+    width: fit-content;
+    font-weight: 500;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 50px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(10px);
+    border-left: 6px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    height: 100vh;
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    width: fit-content;
+
+}
+
+.search input {
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.search input::placeholder {
+    color: white;
+    opacity: 0.7;
+}
+
+.search button {
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.search button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 6px 40px rgba(0, 0, 0, 0.2);
+}
+
+.search button:active {
+    background-color: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 50px rgba(0, 0, 0, 0.3);
+}
+
+input:focus {
+    border-color: white;
+    box-shadow: 0 0 10px white;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.active {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.temp {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border-bottom: 2px solid white;
+    padding-bottom: 50px;
+}
+
+#temp {
+    font-size: 25px;
+    color: white;
+}
+
+.malumot {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.masofa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.masofa h5 {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.selse p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.selse {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.selse svg {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="obhavo container">
+        <div class="left">
+            <div class="img">
+                <img src="img/logo.svg" alt="logo">
+            </div>
+            <div class="text">
+                <div class="h1">
+                    <h1 id="h1">00°</h1>
+                </div>
+                <div class="local">
+                    <h3 id="h3">Location</h3>
+                    <p id="time">00:00 - week, 0 Month '00</p>
+                </div>
+                <div class="obhavo_img">
+                    <img src="img/Cloudy.svg" alt="svg">
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="search">
+                <input type="text" placeholder="Search Location...">
+                <button id="btn">Search</button>
+            </div>
+            <div class="temp">
+                <h1 id="temp">Thunderstorm with light drizzle</h1>
+                <div class="malumot">
+                    <div class="maxTemp masofa">
+                        <h5 id="maxTemp">Temp max</h5>
+                        <div class="selse">
+                            <p id="gradus">00°</p>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 32 32">
+                                <path d="M0 0h32v32H0z" fill="none" />
+                                <path fill="#f00"
+                                    d="M17.5 19.508V8.626h-4v10.88c-1.403.728-2.374 2.18-2.374 3.87a4.376 4.376 0 0 0 8.751.001c0-1.69-.97-3.142-2.376-3.868zm3-14.26c0-2.756-2.244-5-5-5s-5 2.245-5 5v12.727a7.3 7.3 0 0 0-2.375 5.4c0 4.066 3.31 7.377 7.376 7.377s7.375-3.31 7.375-7.377c0-2.086-.878-4.03-2.375-5.402V5.25zm.375 18.13A5.38 5.38 0 0 1 15.5 28.75a5.38 5.38 0 0 1-5.373-5.373c0-1.795.896-3.443 2.376-4.438V5.25c0-1.653 1.343-3 2.997-3s3 1.346 3 3v13.69a5.33 5.33 0 0 1 2.375 4.437zm1.21-14.752l4.5 2.598V6.03z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="minTemp masofa">
+                        <h5 id="minTemp">Temp min</h5>
+                        <div class="selse">
+                            <p id="gradus">00°</p>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="#017fba"
+                                    d="M8 5a4 4 0 1 1 8 0v5.255a7 7 0 1 1-8 0zm1.144 6.895a5 5 0 1 0 5.712 0L14 11.298V5a2 2 0 1 0-4 0v6.298zM8 16h8a4 4 0 0 1-8 0" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="humadity masofa">
+                        <h5 id="humadity">Humidity</h5>
+                        <div class="selse">
+                            <p id="gradus">00%</p>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 512 512">
+                                <path d="M0 0h512v512H0z" fill="none" />
+                                <path fill="none" stroke="#017fba" stroke-miterlimit="10" stroke-width="32"
+                                    d="M400 320c0 88.37-55.63 144-144 144s-144-55.63-144-144c0-94.83 103.23-222.85 134.89-259.88a12 12 0 0 1 18.23 0C296.77 97.15 400 225.17 400 320Z" />
+                                <path fill="none" stroke="#017fba" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="32" d="M344 328a72 72 0 0 1-72 72" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="cloudy masofa">
+                        <h5 id="cloudy">Cloudiness</h5>
+                        <div class="selse">
+                            <p id="gradus">00%</p>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.5"
+                                    d="M19.631 13.751a6.6 6.6 0 0 0-1.333-.701a6.3 6.3 0 0 0-2.276-.437c-1.572-6.12-7.37-6.065-11-3.381m14.61 4.519c2.153 1.474 3.14 4.107.646 6.246c-.91.78-2.245 1.003-3.406 1.003H8.026a5.4 5.4 0 0 1-4.15-1.95C.561 15.31 2.08 11.409 5.021 9.233m14.61 4.519c.404-.127.783-.31 1.1-.568c3.167-2.57-.183-6.017-3.662-6.017C15.003-.45 4.453 3.67１ 5.022 9。23２" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="wind masofa">
+                        <h5 id="wind">Wind</h5>
+                        <div class="selse">
+                            <p id="gradus">00 km/h</p>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+                                <path d="M0 0h256v256H0z" fill="none" />
+                                <path fill="white"
+                                    d="M184 184a32 32 0 0 1-32 32c-13.7 0-26.95-8.93-31.5-21.22a8 8 0 0 1 15-5.56C137.74 195.27 145 200 152 200a16 16 0 0 0 0-32H40a8 8 0 0 1 0-16h112a32 32 0 0 1 32 32m-64-80a32 32 0 0 0 0-64c-13.7 0-26.95 8.93-31.5 21.22a8 8 0 0 0 15 5.56C105.74 60.73 113 56 120 56a16 16 0 0 1 0 32H24a8 8 0 0 0 0 16Zm88-32c-13.7 0-26.95 8.93-31.5 21.22a8 8 0 0 0 15 5.56C193.74 92.73 201 88 208 88a16 16 0 0 1 0 32H32a8 8 0 0 0 0 16h176a32 32 0 0 0 0-64" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
